@@ -1,3 +1,15 @@
 ---
 title: "Census Bureau Variable Finder"
 ---
+
+This website provides a simple interface for searching through Census Bureau variable codes from the American Community Survey. You can load a list of variables by year for either 1-year or 5-year estimates using the navigation bar at the top of the page.
+
+Variable codes are organized by table type:
+
+-   Detailed Tables (Tables start with B or C)
+
+-   Subject Tables (Tables start with S)
+
+-   Demographic Profiles (Tables start with DP)
+
+-   Comparative Profiles (Tables start with CP)

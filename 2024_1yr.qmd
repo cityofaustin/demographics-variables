@@ -7,7 +7,6 @@ page-layout: full
 ```{r}
 #| output: false
 library(tidycensus)
-library(tidyverse)
 library(reactable)
 
 year <- 2024

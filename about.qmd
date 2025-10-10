@@ -2,4 +2,8 @@
 title: "About"
 ---
 
-About this site
+This site was built using [Quarto](https://quarto.org/) and the following R packages:
+
+-   [tidycensus](https://walker-data.com/tidycensus/) for loading variable codes from the census API
+
+-   [reactable](https://glin.github.io/reactable/index.html) for creating interactive, searchable tables
