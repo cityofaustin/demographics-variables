@@ -1,0 +1,49 @@
+---
+title: "American Community Survey Variables: 2023 1-Year Estimates"
+echo: false
+page-layout: full
+---
+
+```{r}
+#| output: false
+library(tidycensus)
+library(reactable)
+
+year <- 2023
+
+#ACS Tables starting with B
+acs1_vars <- load_variables(year, "acs1", cache = TRUE)
+
+#ACS Tables starting with S
+acs1_subject_vars <- load_variables(year, "acs1/subject", cache = TRUE)
+
+#ACS Tables starting with DP
+acs1_profile_vars <- load_variables(year, "acs1/profile", cache = TRUE)
+
+#ACS Tables starting with CP
+acs1_cprofile_vars <- load_variables(year, "acs1/cprofile", cache = TRUE)
+
+```
+
+::: {.panel-tabset}
+## Detailed Tables
+```{r}
+reactable(acs1_vars, filterable = TRUE)
+```
+
+## Subject Tables
+```{r}
+reactable(acs1_subject_vars, filterable = TRUE)
+```
+
+## Demographic Profiles
+```{r}
+reactable(acs1_profile_vars, filterable = TRUE)
+```
+
+## Comparative Profiles
+```{r}
+reactable(acs1_cprofile_vars, filterable = TRUE)
+```
+
+:::

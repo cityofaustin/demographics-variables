@@ -1,0 +1,28 @@
+project:
+  type: website
+  output-dir: docs
+
+website:
+  title: "Census Bureau Variable Finder"
+  navbar:
+    left:
+      - text: American Community Survey
+        menu: 
+          - href: 2024_1yr.qmd
+            text: 2024 1-Year Estimates
+          - href: 2023_5yr.qmd
+            text: 2023 5-Year Estimates
+          - href: 2023_1yr.qmd
+            text: 2023 1-Year Estimates
+      - about.qmd
+
+format:
+  html:
+    theme:
+      - cosmo
+      - custom.scss
+    css: styles.css
+    toc: true
+
+editor: visual
+
