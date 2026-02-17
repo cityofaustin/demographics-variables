@@ -7,7 +7,9 @@ website:
   navbar:
     left:
       - text: American Community Survey
-        menu: 
+        menu:  
+          - href: 2024_5yr.qmd
+            text: 2024 5-Year Estimates
           - href: 2024_1yr.qmd
             text: 2024 1-Year Estimates
           - href: 2023_5yr.qmd

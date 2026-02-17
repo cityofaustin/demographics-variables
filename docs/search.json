@@ -7,9 +7,16 @@
     "text": "This website provides a simple interface for searching through Census Bureau variable codes from the American Community Survey. You can load a list of variables by year for either 1-year or 5-year estimates using the navigation bar at the top of the page.\nVariable codes are organized by table type:\n\nDetailed Tables (Tables start with B or C)\nSubject Tables (Tables start with S)\nDemographic Profiles (Tables start with DP)\nComparative Profiles (Tables start with CP)"
   },
   {
-    "objectID": "2024_1yr.html",
-    "href": "2024_1yr.html",
-    "title": "American Community Survey Variables: 2024 1-Year Estimates",
+    "objectID": "2024_5yr.html",
+    "href": "2024_5yr.html",
+    "title": "American Community Survey Variables: 2024 5-Year Estimates",
+    "section": "",
+    "text": "Detailed TablesSubject TablesDemographic ProfilesComparative Profiles"
+  },
+  {
+    "objectID": "2023_5yr.html",
+    "href": "2023_5yr.html",
+    "title": "American Community Survey Variables: 2023 5-Year Estimates",
     "section": "",
     "text": "Detailed TablesSubject TablesDemographic ProfilesComparative Profiles"
   },
@@ -21,9 +28,9 @@
     "text": "Detailed TablesSubject TablesDemographic ProfilesComparative Profiles"
   },
   {
-    "objectID": "2023_5yr.html",
-    "href": "2023_5yr.html",
-    "title": "American Community Survey Variables: 2023 5-Year Estimates",
+    "objectID": "2024_1yr.html",
+    "href": "2024_1yr.html",
+    "title": "American Community Survey Variables: 2024 1-Year Estimates",
     "section": "",
     "text": "Detailed TablesSubject TablesDemographic ProfilesComparative Profiles"
   },
