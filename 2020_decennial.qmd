@@ -1,0 +1,51 @@
+---
+title: "Decennial Census Variables: 2020"
+echo: false
+page-layout: full
+---
+
+```{r}
+#| output: false
+library(tidycensus)
+library(reactable)
+
+year <- 2020
+
+#PL 94-171 Redistricting Data
+census_vars_pl <- load_variables(year, "pl", cache = TRUE)
+
+#Demographic and Housing Characteristics (DHC)
+census_vars_dhc <- load_variables(year, "dhc", cache = TRUE)
+
+#Demographic Profile
+census_vars_dp <- load_variables(year, "dp", cache = TRUE)
+
+#Detailed DHC-A
+census_vars_dhca <- load_variables(year, "ddhca", cache = TRUE)
+
+#Detailed DHC-B
+census_vars_dhcb <- load_variables(year, "ddhcb", cache = TRUE)
+
+
+```
+
+::: panel-tabset
+## PL 94-171 Redistricting Data
+
+```{r}
+reactable(census_vars_pl, filterable = TRUE)
+```
+
+## Demographic and Housing Characteristics (DHC)
+
+```{r}
+reactable(census_vars_dhc, filterable = TRUE)
+```
+
+## Demographic Profile
+
+```{r}
+reactable(census_vars_dp, filterable = TRUE)
+```
+
+:::
