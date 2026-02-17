@@ -1,0 +1,36 @@
+---
+title: "Decennial Census Variables: 2000"
+echo: false
+page-layout: full
+---
+
+```{r}
+#| output: false
+library(tidycensus)
+library(reactable)
+
+year <- 2000
+
+#Summary File 1
+census_vars_sf1 <- load_variables(year, "sf1", cache = TRUE)
+
+#Summary File 2
+census_vars_sf2 <- load_variables(year, "sf2", cache = TRUE)
+
+```
+
+::: panel-tabset
+## Summary File 1
+
+```{r}
+reactable(census_vars_sf1, filterable = TRUE)
+```
+
+## Summary File 2
+
+```{r}
+reactable(census_vars_sf2, filterable = TRUE)
+```
+
+
+:::
